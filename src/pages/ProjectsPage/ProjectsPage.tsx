@@ -17,6 +17,14 @@ const ProjectsPage: React.FC = () => {
         t('projectsPage:plainly.points.point5'),
     ];
 
+    const nudgePoints = [
+        t('projectsPage:nudge.points.point1'),
+        t('projectsPage:nudge.points.point2'),
+        t('projectsPage:nudge.points.point3'),
+        t('projectsPage:nudge.points.point4'),
+        t('projectsPage:nudge.points.point5'),
+    ];
+
     const schoolApiPoints = [
         t('projectsPage:schoolApi.points.point1'),
         t('projectsPage:schoolApi.points.point2'),
@@ -80,6 +88,12 @@ const ProjectsPage: React.FC = () => {
                     title={t('projectsPage:plainly.title')}
                     points={plainlyPoints}
                     demoUrl="https://plainly.works"
+                />
+
+                <ProjectCard
+                    title={t('projectsPage:nudge.title')}
+                    points={nudgePoints}
+                    githubUrl="https://github.com/ednanf/nudge"
                 />
 
                 <ProjectCard

@@ -43,6 +43,16 @@
         },
         "title": "Mini Community"
     },
+    "nudge": {
+        "points": {
+            "point1": "Desenvolvi uma aplicação full-stack utilizando React, TypeScript, Node.js e Turso (SQLite/libSQL) para automatizar atividades periódicas em aplicações do portfólio e evitar a desativação de clusters gratuitos do MongoDB Atlas por inatividade.",
+            "point2": "Implementei execuções agendadas com Vercel Cron Jobs, autenticação configurável para APIs, verificações manuais, testes de conexão e histórico de execuções.",
+            "point3": "Desenvolvi um sistema de autenticação com administrador único, utilizando hash de senhas com Argon2id, gerenciamento seguro de sessões, limitação de tentativas de login e criptografia AES-256-GCM para proteger credenciais armazenadas.",
+            "point4": "Implementei um sistema de execução resiliente, com controle de concorrência persistido no banco de dados, prevenção de execuções duplicadas, tratamento independente de falhas e proteções contra Server-Side Request Forgery (SSRF).",
+            "point5": "Criei um painel responsivo em React, com interface personalizada para gerenciar aplicações monitoradas, configurar fluxos de autenticação e consultar resultados das execuções, utilizando exclusivamente infraestrutura de serviços gratuitos."
+        },
+        "title": "Nudge"
+    },
     "plainly": {
         "points": {
             "point1": "Desenvolvi o Plainly em colaboração com o OpenAI Codex, combinando minha direção de produto com desenvolvimento assistido por IA no frontend, backend e implantação",
